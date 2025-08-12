@@ -44,7 +44,7 @@ const SingleRoom = ({ room }) => {
 
           </ul>
           {
-            auth ? ( <Link href={`/payment/${room?._id}`}><button className="w-40 h-14 rounded-lg bg-red-400 text-lg cursor-pointer"> Book Now </button></Link>
+            auth ? ( <Link href={'/'}><button className="w-40 h-14 rounded-lg bg-red-400 text-lg cursor-pointer"> Book Now </button></Link>
 
             ) : (
             <span className="text-2xl">Please <Link href={'/login'} className="text-blue-500">Log in</Link> to get  newOffers !</span>)
