@@ -14,7 +14,7 @@ const Home = () => {
     <div>
       <head>
         <title>Renter</title>
-        <link rel='icon' href='/logo1.png'></link>
+       
       </head>
       <Header1/>
       <Header2/>
